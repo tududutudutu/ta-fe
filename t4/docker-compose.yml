@@ -1,0 +1,22 @@
+services:
+  ui:
+    build: ./ui/
+    image: "ui"
+    ports: 
+      - "80:80"
+  server:
+    build: ./server/
+    image: "server"
+    ports:
+      - "3000:3000"
+    depends_on:
+      postgres:
+       condition: service_started
+  postgres:
+    image: "postgres:alpine"
+    ports:
+      - "5432:5432"
+    environment:
+      POSTGRES_DB: "postgres"
+      POSTGRES_PASSWORD: "1234"
+      POSTGRES_USER: "dbuser"

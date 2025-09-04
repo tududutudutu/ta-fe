@@ -1,0 +1,52 @@
+<canvas id="canvas"></canvas>
+<div id="controls">
+  <div>
+    ↑ - Move Forward
+  </div>
+  <div>
+    ↓ - Move Backward
+  </div>
+  <div>
+    ← - Move Left
+  </div>
+  <div>
+    → - Move Right
+  </div>
+  <div>
+    Shift + ↑ - Move Up
+  </div>
+  <div>
+    Shift + ↓ - Move Down
+  </div>
+  <div>
+    Left Mouse Button - Request Pointer Capture
+  </div>
+  <div>
+    Esc - Release Pointer Capture
+  </div>
+</div>
+
+<style>
+ #canvas {
+   background: purple;
+ }
+
+ #controls {
+   position: fixed;
+   top: 0;
+   left: 0;
+   padding: 10px;
+   background: rgb(0 0 0 / .33);
+   display: flex;
+   flex-direction: column;
+   gap: 8px;
+   color: white;
+ }
+
+ *, ::before, ::after {
+   margin: 0;
+   padding: 0;
+ }
+</style>
+
+<script type="module" src="src/index.js"></script>
